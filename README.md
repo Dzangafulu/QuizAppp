@@ -1,2 +1,3 @@
 # QuizApp
-project 2 with hex softwarew
+
+Java-based quiz app with multiple-choice questions and score tracking
